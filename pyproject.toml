@@ -1,0 +1,9 @@
+[project]
+name = "pvars-scan"
+version = "0.1.0"
+description = "Report template variables used across prompt files"
+authors = [{ name = "Joris Visser" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+pvars = "pvars:main"
